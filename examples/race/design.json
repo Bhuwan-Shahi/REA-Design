@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 800,
+    "height": 1000,
+    "space": "sRGB"
+  },
+  "nodes": [
+    {
+      "id": "ground",
+      "kind": "rect",
+      "box": [
+        0,
+        0,
+        800,
+        1000
+      ],
+      "fill": "#102421",
+      "end": "#071613"
+    },
+    {
+      "kind": "text",
+      "id": "series",
+      "text": "RIDGELINE    /    TRAIL SERIES",
+      "box": [
+        36,
+        37,
+        535,
+        22
+      ],
+      "baseline": 54,
+      "fontPx": 17,
+      "fill": "#D5FF42",
+      "bold": true,
+      "trackingPx": 2,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "edition",
+      "text": "ROUND  03",
+      "box": [
+        640,
+        37,
+        140,
+        22
+      ],
+      "baseline": 54,
+      "fontPx": 17,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "id": "rule",
+      "kind": "rect",
+      "box": [
+        36,
+        77,
+        728,
+        2
+      ],
+      "fill": "#F5F4EA"
+    },
+    {
+      "kind": "text",
+      "id": "headline",
+      "text": "RACE RESULTS",
+      "box": [
+        30,
+        102,
+        760,
+        125
+      ],
+      "baseline": 197,
+      "fontPx": 95,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": -3,
+      "family": "Arial"
+    },
+    {
+      "id": "photo",
+      "kind": "image",
+      "box": [
+        36,
+        230,
+        728,
+        339
+      ],
+      "src": "trail.jpg",
+      "radius": 0
+    },
+    {
+      "id": "accent",
+      "kind": "path",
+      "box": [
+        36,
+        511,
+        219,
+        58
+      ],
+      "fill": "#D5FF42",
+      "d": "M36 511 H255 L225 569 H36 Z"
+    },
+    {
+      "kind": "text",
+      "id": "distance",
+      "text": "24 KM   /   OPEN",
+      "box": [
+        51,
+        529,
+        188,
+        26
+      ],
+      "baseline": 549,
+      "fontPx": 20,
+      "fill": "#102421",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "rank",
+      "text": "POS",
+      "box": [
+        37,
+        610,
+        65,
+        21
+      ],
+      "baseline": 626,
+      "fontPx": 16,
+      "fill": "#D5FF42",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "athlete",
+      "text": "ATHLETE",
+      "box": [
+        137,
+        610,
+        180,
+        21
+      ],
+      "baseline": 626,
+      "fontPx": 16,
+      "fill": "#D5FF42",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "finish",
+      "text": "FINISH TIME",
+      "box": [
+        615,
+        610,
+        145,
+        21
+      ],
+      "baseline": 626,
+      "fontPx": 16,
+      "fill": "#D5FF42",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "id": "line0",
+      "kind": "rect",
+      "box": [
+        36,
+        646,
+        728,
+        1
+      ],
+      "fill": "#527068"
+    },
+    {
+      "kind": "text",
+      "id": "pos0",
+      "text": "01",
+      "box": [
+        36,
+        664,
+        78,
+        47
+      ],
+      "baseline": 700,
+      "fontPx": 36,
+      "fill": "#D5FF42",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "winner",
+      "text": "MIRA RAI",
+      "box": [
+        137,
+        662,
+        450,
+        50
+      ],
+      "baseline": 700,
+      "fontPx": 38,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "time0",
+      "text": "01:42:08",
+      "box": [
+        615,
+        666,
+        154,
+        44
+      ],
+      "baseline": 700,
+      "fontPx": 34,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "id": "line1",
+      "kind": "rect",
+      "box": [
+        36,
+        729,
+        728,
+        1
+      ],
+      "fill": "#527068"
+    },
+    {
+      "kind": "text",
+      "id": "pos1",
+      "text": "02",
+      "box": [
+        36,
+        747,
+        78,
+        47
+      ],
+      "baseline": 783,
+      "fontPx": 36,
+      "fill": "#D5FF42",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "runner1",
+      "text": "KAI SHAH",
+      "box": [
+        137,
+        745,
+        450,
+        50
+      ],
+      "baseline": 783,
+      "fontPx": 38,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "time1",
+      "text": "01:45:12",
+      "box": [
+        615,
+        749,
+        154,
+        44
+      ],
+      "baseline": 783,
+      "fontPx": 34,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "id": "line2",
+      "kind": "rect",
+      "box": [
+        36,
+        812,
+        728,
+        1
+      ],
+      "fill": "#527068"
+    },
+    {
+      "kind": "text",
+      "id": "pos2",
+      "text": "03",
+      "box": [
+        36,
+        830,
+        78,
+        47
+      ],
+      "baseline": 866,
+      "fontPx": 36,
+      "fill": "#D5FF42",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "runner2",
+      "text": "LEO PARK",
+      "box": [
+        137,
+        828,
+        450,
+        50
+      ],
+      "baseline": 866,
+      "fontPx": 38,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "time2",
+      "text": "01:48:39",
+      "box": [
+        615,
+        832,
+        154,
+        44
+      ],
+      "baseline": 866,
+      "fontPx": 34,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "id": "footer",
+      "kind": "rect",
+      "box": [
+        36,
+        906,
+        728,
+        2
+      ],
+      "fill": "#D5FF42"
+    },
+    {
+      "kind": "text",
+      "id": "location",
+      "text": "VALLEY LOOP",
+      "box": [
+        36,
+        937,
+        350,
+        25
+      ],
+      "baseline": 956,
+      "fontPx": 19,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "sample",
+      "text": "DEMO RESULTS    /    01",
+      "box": [
+        513,
+        940,
+        255,
+        21
+      ],
+      "baseline": 956,
+      "fontPx": 16,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 1,
+      "family": "Arial"
+    }
+  ]
+}

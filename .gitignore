@@ -3,3 +3,8 @@ research/source/
 .venv/
 runs/
 __pycache__/
+dist/
+*.egg-info/
+*.log
+.pytest_cache/
+.ruff_cache/

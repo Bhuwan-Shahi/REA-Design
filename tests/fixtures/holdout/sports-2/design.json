@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 800,
+    "height": 1000,
+    "space": "sRGB"
+  },
+  "nodes": [
+    {
+      "id": "ground",
+      "kind": "rect",
+      "box": [
+        0,
+        0,
+        800,
+        1000
+      ],
+      "fill": "#30104F"
+    },
+    {
+      "kind": "text",
+      "id": "issue",
+      "text": "SPORTS    /    03",
+      "box": [
+        45,
+        53,
+        700,
+        29
+      ],
+      "baseline": 75,
+      "fontPx": 22,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "kind": "text",
+      "id": "title",
+      "text": "SPLITS",
+      "box": [
+        39,
+        104,
+        730,
+        205
+      ],
+      "baseline": 260,
+      "fontPx": 156,
+      "fill": "#F5F4EA",
+      "bold": true,
+      "trackingPx": 0,
+      "family": "Arial"
+    },
+    {
+      "id": "photo",
+      "kind": "image",
+      "box": [
+        45,
+        310,
+        710,
+        310
+      ],
+      "src": "trail.jpg",
+      "radius": 0
+    },
+    {
+      "kind": "text",
+      "id": "time",
+      "text": "01:24:13",
+      "box": [
+        39,
+        675,
+        740,
+        178
+      ],
+      "baseline": 810,
+      "fontPx": 135,
+      "fill": "#FF9FCE",
+      "bold": true,
+      "trackingPx": -5,
+      "family": "Arial"
+    },
+    {
+      "id": "rule",
+      "kind": "rect",
+      "box": [
+        45,
+        940,
+        710,
+        8
+      ],
+      "fill": "#FF9FCE"
+    }
+  ]
+}
