@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rea-design"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pillow", "jsonschema", "resvg-py", "fonttools"]
+
+[project.scripts]
+rea-design = "rea_design.cli:main"
+
+[tool.setuptools]
+packages = ["rea_design"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
