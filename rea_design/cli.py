@@ -32,6 +32,13 @@ def main():
     parser = argparse.ArgumentParser(prog="rea-design")
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("doctor")
+    series = sub.add_parser("series")
+    series.add_argument("campaign", type=Path)
+    series.add_argument("-o", "--out", type=Path, required=True)
+    make = sub.add_parser("create")
+    make.add_argument("style", type=Path)
+    make.add_argument("brief", type=Path)
+    make.add_argument("-o", "--out", required=True, type=Path)
     scan = sub.add_parser("inspect")
     scan.add_argument("source", type=Path)
     scan.add_argument("-o", "--out", type=Path, required=True)
@@ -43,11 +50,27 @@ def main():
     args = parser.parse_args()
     if args.action == "doctor":
         return doctor()
+    if args.action == "series":
+        from .artboard import series
+
+        try:
+            series(args.campaign, args.out)
+        except (OSError, ValueError, KeyError) as exc:
+            parser.error(str(exc))
+        return
+    if args.action == "create":
+        from .create import create
+
+        try:
+            create(args.style, args.brief, args.out)
+        except (OSError, ValueError, KeyError) as exc:
+            parser.error(str(exc))
+        return
     if args.action == "inspect":
         from .inspect import inspect
 
         try:
-            result = inspect(args.source, args.out, args.apply,args.visual)
+            result = inspect(args.source, args.out, args.apply, args.visual)
             print(
                 json.dumps(
                     {
@@ -67,4 +90,3 @@ def main():
         )
     except (ValueError, OSError, RuntimeError) as exc:
         parser.error(str(exc))
-

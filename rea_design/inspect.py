@@ -133,11 +133,15 @@ def inspect(path, out, patch=None, visual=None):
     if nodes:
         validate(design)
     from .intelligence import study
-    review_file=out/"visual.json"
-    review=read(visual) if visual else read(review_file) if review_file.exists() else None
-    report["style"]=study(im,report,review)
-    if visual:save(review_file,review)
-    save(out/"style.json",report["style"])
+
+    review_file = out / "visual.json"
+    review = (
+        read(visual) if visual else read(review_file) if review_file.exists() else None
+    )
+    report["style"] = study(im, report, review)
+    if visual:
+        save(review_file, review)
+    save(out / "style.json", report["style"])
     save(out / "analysis.json", report)
     save(
         out / "review.json",
@@ -188,7 +192,10 @@ def draw_reports(im, out, report):
         f"<p>{len(report['assets'])} textured areas · {len(report['layout']['guides'])} alignments</p>"
     )
     from .intelligence import panel
-    html.insert(next(i for i,value in enumerate(html) if "<main>" in value),panel(report))
+
+    html.insert(
+        next(i for i, value in enumerate(html) if "<main>" in value), panel(report)
+    )
     if not rows:
         html.append(
             "<p>No reliable text regions detected. Check for stylized or unsupported lettering.</p>"
@@ -234,4 +241,3 @@ def draw_reports(im, out, report):
     thumb.save(out / "thumb.jpg", quality=88)
     (out / "report.html").write_text("".join(html), encoding="utf8")
     (out / "DESIGN.md").write_text("\n\n".join(md), encoding="utf8")
-
