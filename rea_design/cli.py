@@ -16,6 +16,7 @@ def doctor():
         "cv2",
         "numpy",
         "rapidocr",
+        "pypdfium2",
         "onnxruntime",
     ]:
         try:
@@ -31,12 +32,33 @@ def main():
     parser = argparse.ArgumentParser(prog="rea-design")
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("doctor")
+    scan = sub.add_parser("inspect")
+    scan.add_argument("source", type=Path)
+    scan.add_argument("-o", "--out", type=Path, required=True)
+    scan.add_argument("--apply", type=Path)
+    scan.add_argument("--visual", type=Path)
     run = sub.add_parser("render")
     run.add_argument("source", type=Path)
     run.add_argument("-o", "--out", type=Path, required=True)
     args = parser.parse_args()
     if args.action == "doctor":
         return doctor()
+    if args.action == "inspect":
+        from .inspect import inspect
+
+        try:
+            result = inspect(args.source, args.out, args.apply,args.visual)
+            print(
+                json.dumps(
+                    {
+                        "report": str(args.out / "report.html"),
+                        "text": len(result["text"]),
+                    }
+                )
+            )
+        except (OSError, ValueError, RuntimeError) as exc:
+            parser.error(str(exc))
+        return
     try:
         print(
             json.dumps(
@@ -45,3 +67,4 @@ def main():
         )
     except (ValueError, OSError, RuntimeError) as exc:
         parser.error(str(exc))
+
